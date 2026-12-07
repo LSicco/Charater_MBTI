@@ -2,9 +2,7 @@
 <html lang="ko"><head><meta charset="utf-8"><title>최애캐릭터 MBTI</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-/* 안내: 이 CSS는 수정할 때마다 아래에 덮어쓰는 방식으로 쌓였습니다.
-   같은 선택자가 여러 번 나오면 가장 아래에 있는 규칙이 적용됩니다. */
-/* ===== 기본 색상 변수 / 공통 레이아웃 (라이트·다크) ===== */
+
 :root{--bg:#f6f5fa;--card:#fff;--tx:#1c1b2e;--sub:#757489;--bd:#ece9f5;--pk:#d6407f;--pu:#6d3fe0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15141f;--card:#211f31;--tx:#f1effa;--sub:#a5a3bb;--bd:#33304a;--pk:#ff7ab0;--pu:#a98bff;color-scheme:dark}}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -43,7 +41,7 @@ svg text{fill:var(--tx);font-weight:700;font-size:13px}
 .cp img{width:64px;height:64px;object-fit:cover;object-position:top;border-radius:12px;flex:none}
 .cp div{display:flex;flex-direction:column;gap:2px}.cp small{font-weight:800}.cp em{font-style:normal;color:var(--pu);font-size:13px}.cp span{font-size:13px;color:var(--sub)}
 
-/* ===== 배경 v1 (이후 블록이 덮어씀) ===== */
+/* ===== 배경 v1 ===== */
 :root{--g1:#ffd9ec;--g2:#d3f3ff;--g3:#fff2b3;--dot:#ffffffaa;--tt:#1c1b2e;--ol:#fff}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--g1:#4a1d52;--g2:#173a5c;--g3:#4a3a14;--dot:#ffffff18;--tt:#fff;--ol:#2a1a4a}}
 body{background:radial-gradient(circle at 8% 6%,var(--g1) 0,transparent 45%),radial-gradient(circle at 95% 18%,var(--g2) 0,transparent 45%),radial-gradient(circle at 50% 100%,var(--g3) 0,transparent 50%),radial-gradient(var(--dot) 2px,transparent 2.5px) 0 0/24px 24px,var(--bg);background-attachment:fixed;min-height:100vh;position:relative;overflow-x:hidden}
@@ -127,7 +125,7 @@ h1 em{background:linear-gradient(90deg,#ff5fa2,#8b5cf6);-webkit-background-clip:
 .box,.sheet{border-top:4px solid #c7b2ff}
 .sheet{border-top-color:#ff9cc7}
 
-/* ===== 스티커 느낌 스타일 v2 (일부는 아래 부드러운 스타일이 덮어씀) ===== */
+/* ===== 스티커 느낌 스타일 v2 ===== */
 :root{--ink:#2b2340;--bg:#fff6e3;--card:#fff;--bd:#2b2340;--dot:#2b234016}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#efeaff;--bg:#1d1830;--card:#2a2444;--bd:#efeaff55;--dot:#ffffff0f}}
 body{background:radial-gradient(var(--dot) 1.5px,transparent 2px) 0 0/18px 18px,var(--bg);background-attachment:scroll}
