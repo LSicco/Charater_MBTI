@@ -2,8 +2,6 @@
 <html lang="ko"><head><meta charset="utf-8"><title>최애캐릭터 MBTI</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-/* 안내: 같은 선택자가 여러 번 나오면 아래쪽 규칙이 적용됩니다.
-   (여러 번 고치며 생긴 중복 속성은 정리해 둠) */
 /* ===== 기본 색상 변수 / 공통 레이아웃 (라이트·다크) ===== */
 :root{--tx:#1c1b2e;--sub:#757489;--pk:#d6407f;--pu:#6d3fe0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#211f31;--tx:#f1effa;--sub:#a5a3bb;--bd:#33304a;--pk:#ff7ab0;--pu:#a98bff;color-scheme:dark}}
@@ -131,7 +129,7 @@ h1{color:var(--tx)}
 .grid button:nth-child(n){border-width:3px}
 .box,.sheet{border-top:4px solid #c7b2ff}
 .sheet{border-top-color:#ff9cc7}
-/* ===== 스티커 느낌 스타일 v2 (일부는 아래 부드러운 스타일이 덮어씀) ===== */
+/* ===== 스티커 느낌 스타일 v2 ===== */
 :root{--card:#fff;}
 @media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#efeaff;--card:#2a2444;--bd:#efeaff55;}}
 h1,.nm,.sh,.st{font-family:"Jua","Noto Sans KR",sans-serif;font-weight:400}
@@ -209,7 +207,7 @@ const E=[
 ["하와와 텔레파시","와쿠와쿠! 이거 재밌겠다!",4,"먹을 것 앞에서 바로 통하는 단짝",2,"설명 없이 넘어가는 느긋함에 답답해요"],
 ["마법 수집 탐구","…나쁘지 않네.",6,"서로의 실력을 인정하는 천재 콤비",4,"계획 없는 모험에 매번 끌려다녀요"],
 ["혈귀술 · 폭혈","…읍!",1,"작고 귀여운 둘이 서로를 지켜줘요",6,"가볍게 던지는 말에 당황해요"],
-["고무고무 피스톨","나는 해적왕이 될 거야!",5,"꿈을 향해 직진하는 단순무식 듀오",2,"느긋함의 속도 차이에 답답해요"],
+["니카 루피","나는 해적왕이 될 거야!",5,"꿈을 향해 직진하는 단순무식 듀오",2,"느긋함의 속도 차이에 답답해요"],
 ["다중 그림자 분신술","포기하지 않는 게 내 닌자도다!",4,"꿈이 큰 두 사람, 말이 필요 없어요",6,"여유와 필사적인 마음의 온도차"],
 ["무량공처","걱정 마, 내가 최강이니까.",2,"서로 인정하는 천재끼리 최고의 팀",5,"열정 앞에서는 장난이 잘 안 먹혀요"],
 ["날아오르는 속공","나는 작아도 높이 날 수 있어!",0,"응원하고 응원받는 에너지 콤비",6,"여유로운 태도에 괜히 승부욕이 불타요"]];
